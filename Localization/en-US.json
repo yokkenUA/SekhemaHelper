@@ -1,4 +1,5 @@
 {
+  "plugin.description": "Scores Trial of the Sekhemas rooms and draws the best route on the floor map.",
   "sk.profile": "Profile",
   "sk.active_profile": "Active Profile",
   "sk.debug": "Debug (show weights)",
